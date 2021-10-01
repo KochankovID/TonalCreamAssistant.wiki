@@ -4,9 +4,26 @@ We decided to use Django as a service for the admin panel because it has the mos
 To generate mock data run `python manage.py gen_data`
 ***
 
+# Vendor service
+We decided to use FastApi as one of the fastest and useful framework. As ORM we used a new library called SQL models. It contains sqlalchemy and pydantic model in one model.
+
+With this service you can:
+* get vendor info by id
+* get all vendors
+* get product info by id
+* get all products
+* get products by color
+
+This server has API specification (check another Wiki page called [Vendor API](https://github.com/KochankovID/TonalCreamAssistant/wiki/Vendor-API))
+
+***
 
 # Nginx
-In the current configuration, Nginx serves static files from Django admin and acts as a proxy server for it. But it'll change in the future (for security reasons).
+In the current configuration, Nginx serves static files from Django admin and acts like a proxy server for it. But it'll change in the future (for security reasons).
+
+***
 
 # PostgreSQL
 We created a separate Dockerfile for the DB and SQL scheme files. The reason for that is that we want to create or DB as the container starts. And we want to upload this configuration to the docker hub.
+
+You can check [ER diagram](https://github.com/KochankovID/TonalCreamAssistant/wiki/ER-diagram)
