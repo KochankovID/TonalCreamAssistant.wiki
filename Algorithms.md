@@ -1,1 +1,0 @@
-This page contains desctiption of algorithms for TonalCreamAssistant
