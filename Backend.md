@@ -1,3 +1,10 @@
+# CV service
+We decided to use Flask for a CV service because it is lightweight and synchronous (CV is a cpu-bound task).
+
+We add swagger to have easy access to the routes. Now this service only has one route, which takes an image and return color of face skin (using OpenCV [see](https://github.com/KochankovID/TonalCreamAssistant/wiki/Face-recognition)).
+
+We are going to add more routes to this service and tests.
+
 # Admin panel
 We decided to use Django as a service for the admin panel because it has the most customizable and useful admin panel. ~~We will add mock-data generation in this service in the future.~~
 
